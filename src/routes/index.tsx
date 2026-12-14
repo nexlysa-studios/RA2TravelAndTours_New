@@ -5,6 +5,7 @@ import hero from "@/assets/hero.jpg";
 import mobileHeroVideo from "@/assets/hero-mobile.mp4";
 import heroVideo from "@/assets/herovid.mp4";
 import safari from "@/assets/safari.jpg";
+import saLogo from "@/assets/sa-logo.png";
 import google from "@/assets/google.svg";
 import { CONTACT } from "@/lib/site";
 import { publicPackagesOptions } from "@/lib/packages";
@@ -17,16 +18,17 @@ export const Route = createFileRoute("/")({
   loader: ({ context }) => context.queryClient.ensureQueryData(publicPackagesOptions),
   head: () => ({
     meta: [
-      { title: "RA2 Travel and Tours — Your South Africa. Beautifully personal." },
+      { title: "Private Cape Town Tours & South Africa Safaris | RA2" },
       {
         name: "description",
         content:
-          "Private Cape Town tours, safaris and tailor-made journeys, personally hosted by Rezah Payne and the RA2 team.",
+          "Explore Cape Town on a private guided tour, visit the Winelands or plan a South Africa safari. RA2 creates personal journeys around your interests.",
       },
-      { property: "og:title", content: "RA2 Travel and Tours" },
+      { property: "og:title", content: "Private Cape Town Tours & South Africa Safaris | RA2" },
       {
         property: "og:description",
-        content: "Private Cape Town tours, safaris and tailor-made journeys.",
+        content:
+          "Explore Cape Town on a private guided tour, visit the Winelands or plan a South Africa safari. RA2 creates personal journeys around your interests.",
       },
     ],
   }),
@@ -106,18 +108,21 @@ function Home() {
         <div className="container-site relative z-20 pb-20 pt-40 text-ivory">
           <p className="hero-entry hero-entry-1 eyebrow mb-5">RA2 Travel and Tours · Cape Town</p>
           <h1 className="hero-entry hero-entry-2 max-w-4xl text-5xl md:text-8xl">
-            Your South Africa.
+            Discover South Africa.
             <br />
-            <em className="font-normal">Beautifully personal.</em>
+            <em className="font-normal">Experience It Your Way.</em>
           </h1>
           <p className="hero-entry hero-entry-3 mt-6 max-w-xl text-lg text-ivory/90">
-            Private Cape Town tours, safaris and tailor-made journeys.
+            <span className="block italic">Every journey, uniquely yours.</span>
+            <span className="mt-3 block">Private Cape Town tours, unforgettable safaris and tailor-made South African journeys designed around you.</span>
           </p>
           <div className="hero-entry hero-entry-4 mt-9 flex flex-wrap gap-3">
-            <GoldButton to="/tours">Explore Tours</GoldButton>
-            <GoldButton to="/plan-my-trip" variant="outline">
-              Plan My Trip
-            </GoldButton>
+            <GoldButton to="/plan-my-trip">Plan Your Private Journey →</GoldButton>
+            <img
+              src={saLogo}
+              alt="South African flag"
+              className="size-12 self-center object-contain md:size-14"
+            />
           </div>
         </div>
       </section>

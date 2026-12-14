@@ -1,3 +1,57 @@
 [build]
   command = "npm run build"
   publish = "dist"
+
+[[redirects]]
+  from = "https://www.ra2travelandtours.co.za/*"
+  to = "https://ra2travelandtours.co.za/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-us"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wine-tour"
+  to = "/tours/winelands"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/airport-transfers"
+  to = "/transfers"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/custom-tours"
+  to = "/tailor-made"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/adventure-tour"
+  to = "/tours"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/aquila-safari-tour"
+  to = "/tours/aquila"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/plan-my-trip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms-and-conditions"
+  to = "/terms"
+  status = 301
+  force = true

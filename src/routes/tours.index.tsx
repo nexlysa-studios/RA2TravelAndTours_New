@@ -10,16 +10,16 @@ export const Route = createFileRoute("/tours/")({
   loader: ({ context }) => context.queryClient.ensureQueryData(publicPackagesOptions),
   head: () => ({
     meta: [
-      { title: "Private Tours from Cape Town — RA2 Travel and Tours" },
+      { title: "Private Cape Town Tours & Day Trips | RA2 Travel and Tours" },
       {
         name: "description",
         content:
-          "Private day tours: Cape Peninsula, Winelands, City & Table Mountain and safari days.",
+          "Book a private Cape Town tour with your own guide. Explore the Cape Peninsula, Cape Winelands, Table Mountain and more on a day trip planned around you.",
       },
-      { property: "og:title", content: "Private Tours — RA2 Travel and Tours" },
+      { property: "og:title", content: "Private Cape Town Tours | RA2 Travel and Tours" },
       {
         property: "og:description",
-        content: "Private day tours from Cape Town with your own guide.",
+        content: "Explore the Cape Peninsula, Winelands and Table Mountain on a private day tour from Cape Town.",
       },
     ],
   }),
@@ -46,7 +46,7 @@ function Tours() {
     <>
       <PageHero
         eyebrow="Private Tours"
-        title="Day tours, entirely your own."
+        title="Private Cape Town tours, planned around you."
         intro="Choose a route, then let us shape the timings, stops and pace around you."
         image={hero}
       />

@@ -8,14 +8,17 @@ export const Route = createFileRoute("/tailor-made")({
   loader: ({ context }) => context.queryClient.ensureQueryData(publicPackagesOptions),
   head: () => ({
     meta: [
-      { title: "Tailor-made South African Journeys — RA2 Travel and Tours" },
+      { title: "Tailor-Made South Africa Tours & Holidays | RA2" },
       {
         name: "description",
         content:
-          "Multi-day journeys along the Garden Route, Cape coast and safari, planned around you.",
+          "Plan a tailor-made South Africa holiday with private tours, handpicked stays and safari experiences. Tell RA2 your dates and interests for a personalised itinerary.",
       },
-      { property: "og:title", content: "Tailor-made Journeys — RA2" },
-      { property: "og:description", content: "More time. More South Africa." },
+      { property: "og:title", content: "Tailor-Made South Africa Holidays | RA2" },
+      {
+        property: "og:description",
+        content: "Plan a private South African journey with tours, stays and safari experiences shaped around you.",
+      },
     ],
   }),
   component: Page,
@@ -32,9 +35,7 @@ function Page() {
         eyebrow="Tailor-made Journeys"
         title={
           <>
-            More time.
-            <br />
-            More South Africa.
+            Tailor-made South African journeys.
           </>
         }
         intro="Curated journeys with seamless travel, handpicked stays and experiences shaped around you."

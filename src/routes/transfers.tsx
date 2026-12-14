@@ -29,17 +29,14 @@ export const Route = createFileRoute("/transfers")({
   },
   head: () => ({
     meta: [
-      { title: "Private Transfers in Cape Town | RA2 Travel and Tours" },
+      { title: "Cape Town Airport Transfers & Private Drivers | RA2" },
       {
         name: "description",
         content:
-          "Private airport, hotel, safari lodge and city-to-city transfers across Cape Town and South Africa.",
+          "Arrange a private Cape Town airport transfer, hotel pickup or trip to a safari lodge. RA2 plans your route, vehicle and timing around your journey.",
       },
-      { property: "og:title", content: "Private Transfers | RA2 Travel and Tours" },
-      {
-        property: "og:description",
-        content: "Arrive ready for what’s next with a private RA2 transfer.",
-      },
+      { property: "og:title", content: "Cape Town Airport Transfers | RA2" },
+      { property: "og:description", content: "Private airport pickups, hotel transfers and journeys from Cape Town, arranged around your plans." },
     ],
   }),
   component: Page,

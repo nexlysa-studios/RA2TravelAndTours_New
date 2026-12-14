@@ -63,6 +63,7 @@ export const Route = createFileRoute("/plan-my-trip")({
   head: () => ({
     meta: [
       { title: "Plan Your Journey | RA2 Travel and Tours" },
+      { name: "robots", content: "noindex, follow" },
       {
         name: "description",
         content:
